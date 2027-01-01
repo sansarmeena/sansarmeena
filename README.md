@@ -1,6 +1,6 @@
 ### Sansar Raj Meena
 
-**Principal Investigator, [NATURA](https://www.ogs.it/en/projects/natura) (€1.25M FIS 3 Starting Grant, 2026–2031)** · **Researcher, [OGS](https://www.ogs.it/en)** (National Institute of Oceanography and Applied Geophysics, Italy)  
+**Principal Investigator, [NATURA](https://fisnatura.online) (€1.25M FIS 3 Starting Grant, 2026–2031)** · **Researcher, [OGS](https://www.ogs.it/en)** (National Institute of Oceanography and Applied Geophysics, Italy)  
 **Visiting Researcher**, Center for Remote Sensing, **Boston University** · **External Researcher**, **University of Padova**
 
 I work at the intersection of **GeoAI, Earth-observation foundation models, airborne LiDAR, and radar interferometry (InSAR / NASA–ISRO NISAR)** for landslides and mountain geohazards.
