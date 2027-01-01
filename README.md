@@ -1,63 +1,36 @@
-# Sansar Raj Meena — personal website
+### Sansar Raj Meena
 
-Academic website built on the [al-folio](https://github.com/alshedivat/al-folio) Jekyll theme,
-laid out like [aguyfromshivalik.github.io](https://github.com/aguyfromshivalik/aguyfromshivalik.github.io):
-Home, Research, Publications, News, Contact and Memories.
+**Principal Investigator, [NATURA](https://www.ogs.it/en/projects/natura) (€1.25M FIS 3 Starting Grant, 2026–2031)** · **Researcher, [OGS](https://www.ogs.it/en)** (National Institute of Oceanography and Applied Geophysics, Italy)  
+**Visiting Researcher**, Center for Remote Sensing, **Boston University** · **External Researcher**, **University of Padova**
 
-## Where things live
+I work at the intersection of **GeoAI, Earth-observation foundation models, airborne LiDAR, and radar interferometry (InSAR / NASA–ISRO NISAR)** for landslides and mountain geohazards.
 
-| What | File |
-| --- | --- |
-| Name, site URL, author-name highlighting | `_config.yml` (`first_name`, `url`, `scholar:`) |
-| Home page text, subtitle, photo | `_pages/about.md`, photo at `assets/img/prof_pic.jpg` |
-| Research page | `_pages/research.md` |
-| Contact page and map | `_pages/contact.md` |
-| News items | `_news/announcement_*.md` (one file per item) |
-| Social icons (email, ORCID, Scholar, …) | `_data/socials.yml` |
-| Publications | `_bibliography/papers.bib` |
-| Memories (photo gallery) | `_data/memories.yml`, photos in `assets/memories/` |
+[Website](https://sansarmeena.com) · [CV](https://sansarmeena.com/cv/) · [Google Scholar](https://scholar.google.com/citations?user=LZ2X_okAAAAJ) · [ORCID](https://orcid.org/0000-0001-6175-6491) · [Hugging Face](https://huggingface.co/sansarmeena) · [LinkedIn](https://www.linkedin.com/in/sansar-raj-meena/)
 
-## Updating publications
+---
 
-`papers.bib` is generated from the public ORCID record:
+### Selected Open-Source Models & Benchmarks
 
-```
-python bin/orcid_to_bib.py
-```
+- **[OROS-3D](https://github.com/sansarmeena/OROS-3D)** — Self-supervised adaptation of a forest LiDAR foundation model (ForPT) to sparse airborne LiDAR on steep, forested mountain slopes.  
+  [Paper (arXiv:2612.50326)](https://arxiv.org/abs/2612.50326) · [Project Page](https://sansarmeena.github.io/OROS-3D/) · [Weights](https://huggingface.co/sansarmeena/OROS-3D) · [Interactive 3D Viewer](https://huggingface.co/spaces/sansarmeena/OROS-3D)
+- **[HR-GLDD](https://github.com/sansarmeena/HR-GLDD-A-Global-High-resolution-Landslide-Mapping-Data)** — High-Resolution Global Landslide Detection Dataset (PlanetScope 3 m imagery across 10 major triggering events; *Earth System Science Data*, 2023).
+- **[Large-scale Multi-Spatiotemporal Landslide Mapping](https://github.com/sansarmeena/Large-scale-multi-spatiotemporal-landslide-mapping)** — Transferable deep-learning models for rainfall- and earthquake-induced landslides across scales.
+- **[SAR Landslide Mapping (Attention U-Net)](https://github.com/sansarmeena/Landslide-mapping-on-SAR-data-by-Attention-U-Net)** — Cloud-penetrating SAR landslide detection with Attention U-Net.
+- **[Multi-Temporal Landslide Mapping (Nepal)](https://github.com/sansarmeena/Multi-Temporal-Landslide-Mapping-Nepal)** — Multi-temporal deep learning for post-earthquake and monsoon landslide inventories in the Himalaya.
 
-It keeps journal articles, conference papers and preprints with a DOI, drops EGU abstracts and
-discussion preprints that have a final version, and adds `abbr`, `bibtex_show` and `selected`.
-Edit `SELECTED`, `SKIP_DOIS` and `MANUAL` at the top of the script to change what is shown.
+---
 
-## Memories
+### Research Focus (Meena Lab · NATURA)
 
-`_pages/memories.md` renders `_data/memories.yml`, newest first, grouped by year. Each event has
-`title`, `place`, `date`, `caption`, `category` (conference, visit, fieldwork or award), the
-LinkedIn post link(s), and a list of photos. For each photo put `<file>.jpg` (max 1600 px) and
-`<file>-thumb.jpg` (480x360 crop) in `assets/memories/`, and give its width and height in the YAML
-so the lightbox opens at the right size. Delete an entry (and its files) to remove an event.
+- **3D & EO Foundation Models:** Self-supervised representation learning (I-JEPA, MAE, LiDAR point transformers) for steep terrain, sparse scans, and cross-event transfer.
+- **Global & Regional Landslide Mapping:** High-resolution optical, SAR, and repeat airborne LiDAR change detection and volume estimation.
+- **Slope Deformation & Geohazards:** Pre- and post-failure kinematics using satellite radar (Sentinel-1, NISAR) and multi-temporal elevation models.
 
-## Deploying on GitHub Pages at sansarmeena.com
+---
 
-1. Create a public, empty repository `sansarmeena.github.io` and push this folder to `main`.
-2. Repository → Settings → Actions → General → Workflow permissions: **Read and write**.
-3. The `Deploy site` workflow builds into the `gh-pages` branch (the `CNAME` file goes with it).
-   Settings → Pages → Source: **Deploy from a branch**, branch **gh-pages**, folder `/ (root)`.
-4. Namecheap → Domain List → sansarmeena.com → Advanced DNS: delete the parking records
-   (the `CNAME www → parkingpage.namecheap.com` and the `URL Redirect @`), then add
-   - `A @ 185.199.108.153`, `A @ 185.199.109.153`, `A @ 185.199.110.153`, `A @ 185.199.111.153`
-   - `CNAME www sansarmeena.github.io.`
-5. Settings → Pages → Custom domain: `sansarmeena.com`, Save, wait for the DNS check, then tick
-   **Enforce HTTPS** (the certificate can take up to an hour).
-6. Recommended: GitHub → your profile Settings → Pages → **Add a verified domain**, so no one
-   else can attach sansarmeena.com to their repository.
+### Recognition & Background
 
-## Local preview
-
-Ruby is not needed on Windows; WSL works:
-
-```
-cd ~/site && bundle install && bundle exec jekyll serve
-```
-
-then open http://localhost:4000.
+- **PI, NATURA** — €1.25M 5-year Starting Grant, Italian Science Fund (FIS 3, 2026–2031; Italy's national equivalent of an ERC Starting Grant)
+- **Stanford–Elsevier Top 2% Most-Cited Scientists** (2026 single-year list)
+- **Italian National Qualification for Associate Professor** (2023–2035)
+- Previously Assistant Professor (2022–2024) & Research Fellow (2021; 2025–2026), University of Padova; Researcher, ITC University of Twente (2020–2023); PhD, University of Salzburg (2021)
