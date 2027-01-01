@@ -13,6 +13,8 @@ I work at the intersection of **GeoAI, Earth-observation foundation models, airb
 
 - **[OROS-3D](https://github.com/sansarmeena/OROS-3D)** — Self-supervised adaptation of a forest LiDAR foundation model (ForPT) to sparse airborne LiDAR on steep, forested mountain slopes.  
   [Paper (arXiv:2612.50326)](https://arxiv.org/abs/2612.50326) · [Project Page](https://sansarmeena.github.io/OROS-3D/) · [Weights](https://huggingface.co/sansarmeena/OROS-3D) · [Interactive 3D Viewer](https://huggingface.co/spaces/sansarmeena/OROS-3D)
+- **[I-JEPA vs MAE Landslide Mapping](https://github.com/sansarmeena/ijepa-mae-landslide)** — Pre-registered comparison of 867M-parameter I-JEPA and MAE encoders trained on 4.8M 20 cm aerial orthophotos, with frozen protocol, study log, split manifests, and code.  
+  [Preprint (EarthArXiv)](https://doi.org/10.31223/x5f539) · [Weights & Results (Zenodo, CC BY 4.0)](https://doi.org/10.5281/zenodo.25502475)
 - **[HR-GLDD](https://github.com/sansarmeena/HR-GLDD-A-Global-High-resolution-Landslide-Mapping-Data)** — High-Resolution Global Landslide Detection Dataset (PlanetScope 3 m imagery across 10 major triggering events; *Earth System Science Data*, 2023).
 - **[Large-scale Multi-Spatiotemporal Landslide Mapping](https://github.com/sansarmeena/Large-scale-multi-spatiotemporal-landslide-mapping)** — Transferable deep-learning models for rainfall- and earthquake-induced landslides across scales.
 - **[SAR Landslide Mapping (Attention U-Net)](https://github.com/sansarmeena/Landslide-mapping-on-SAR-data-by-Attention-U-Net)** — Cloud-penetrating SAR landslide detection with Attention U-Net.
